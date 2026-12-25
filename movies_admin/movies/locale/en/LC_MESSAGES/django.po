@@ -1,0 +1,86 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: movies_admin\n"
+"Language: en\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+msgid "movies"
+msgstr "Movies"
+
+msgid "created"
+msgstr "created"
+
+msgid "modified"
+msgstr "modified"
+
+msgid "name"
+msgstr "name"
+
+msgid "description"
+msgstr "description"
+
+msgid "genre"
+msgstr "genre"
+
+msgid "genres"
+msgstr "genres"
+
+msgid "full name"
+msgstr "full name"
+
+msgid "person"
+msgstr "person"
+
+msgid "persons"
+msgstr "persons"
+
+msgid "movie"
+msgstr "movie"
+
+msgid "tv show"
+msgstr "tv show"
+
+msgid "title"
+msgstr "title"
+
+msgid "creation date"
+msgstr "creation date"
+
+msgid "rating"
+msgstr "rating"
+
+msgid "type"
+msgstr "type"
+
+msgid "film work"
+msgstr "film work"
+
+msgid "film works"
+msgstr "film works"
+
+msgid "genre film work"
+msgstr "genre film work"
+
+msgid "genre film works"
+msgstr "genre film works"
+
+msgid "actor"
+msgstr "actor"
+
+msgid "director"
+msgstr "director"
+
+msgid "writer"
+msgstr "writer"
+
+msgid "role"
+msgstr "role"
+
+msgid "person film work"
+msgstr "person film work"
+
+msgid "person film works"
+msgstr "person film works"
