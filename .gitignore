@@ -1,0 +1,9 @@
+.idea/
+venv/
+.env
+__pycache__/
+*.py[cod]
+.pgdata/
+static/
+*.log
+db.sqlite3
